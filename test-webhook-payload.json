@@ -1,0 +1,12 @@
+{
+  "rawPath": "/",
+  "requestContext": {
+    "http": {
+      "method": "POST"
+    }
+  },
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": "{\"message\":{\"chat\":{\"id\":\"5563970040\"},\"text\":\"/jobs\"}}"
+}
